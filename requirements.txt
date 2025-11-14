@@ -1,0 +1,6 @@
+requests
+pandas
+beautifulsoup4
+tqdm
+lxml
+html5lib
